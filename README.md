@@ -1,54 +1,68 @@
-# Olá, eu sou o Luiz Filipe! 👋
+<p align="center">
+  <img src="./banner.svg" alt="Luiz Filipe — QA Engineer at Accenture and Full Stack Developer" width="100%" />
+</p>
 
-<div align="center">
-  <img height="150" src="https://media.giphy.com/media/M9gbBd9nbDrOTu1Mqx/giphy.gif"  />
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/filipee01/"><img src="https://img.shields.io/badge/LinkedIn-filipee01-161A24?style=flat-square&logo=linkedin&logoColor=38BDF8" /></a>
+  <a href="mailto:luizlipinho-2011@hotmail.com"><img src="https://img.shields.io/badge/Email-luizlipinho--2011%40hotmail.com-161A24?style=flat-square&logo=maildotru&logoColor=38BDF8" /></a>
+  <img src="https://img.shields.io/badge/Based_in-Jo%C3%A3o_Pessoa%2C_Brazil-161A24?style=flat-square" />
+  <img src="https://img.shields.io/badge/Open_to-remote_work-161A24?style=flat-square" />
+</p>
 
-### Software Quality Engineer 💻
+## About
 
-Tenho 24 anos e sou de Pernambuco. Atualmente atuo como QA e estudo Ciência da Computação na Universidade Federal da Paraíba e sou apaixonado por tecnologia e programação.
+Quality Engineer at **Accenture** and **full stack developer**. I work on the Automation team of an international healthcare project, running automated tests during upgrade cycles, analyzing results across environments and tracking work in Azure DevOps and Jira within a Scrum team.
 
----
+On the development side, I build full stack web systems with **Next.js, Node.js, TypeScript and Supabase**, covered by end-to-end tests in **Playwright**, and I work with applied AI (**GraphRAG, LangGraph, LLMs**).
 
-### 🛠️ Minhas Habilidades (Tech Stack)
+B.Sc. in Computer Science in progress at **UFPB** · Degree in Systems Analysis and Development.
 
-#### Linguagens Principais
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+## Stack
 
-#### Frameworks & Bibliotecas
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![React](https://img.shields.io/badge/Cypress-339903?style=for-the-badge&logo=cypress&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+**Testing & Quality**
+<br/>
+<img src="https://img.shields.io/badge/Playwright-161A24?style=flat-square&logo=playwright&logoColor=2EAD33" />
+<img src="https://img.shields.io/badge/Cypress-161A24?style=flat-square&logo=cypress&logoColor=white" />
+<img src="https://img.shields.io/badge/Postman-161A24?style=flat-square&logo=postman&logoColor=FF6C37" />
+<img src="https://img.shields.io/badge/Tricentis_Tosca-161A24?style=flat-square" />
+<img src="https://img.shields.io/badge/Azure_DevOps-161A24?style=flat-square&logo=azuredevops&logoColor=0078D7" />
+<img src="https://img.shields.io/badge/Jira-161A24?style=flat-square&logo=jira&logoColor=0052CC" />
 
-#### Ferramentas
-![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![GitHub](https://img.shields.io/badge/Postman-E44C30?style=for-the-badge&logo=postman&logoColor=white)
+**Front-end**
+<br/>
+<img src="https://img.shields.io/badge/React-161A24?style=flat-square&logo=react&logoColor=61DAFB" />
+<img src="https://img.shields.io/badge/Next.js-161A24?style=flat-square&logo=nextdotjs&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-161A24?style=flat-square&logo=typescript&logoColor=3178C6" />
+<img src="https://img.shields.io/badge/JavaScript-161A24?style=flat-square&logo=javascript&logoColor=F7DF1E" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-161A24?style=flat-square&logo=tailwindcss&logoColor=06B6D4" />
 
----
+**Back-end & Data**
+<br/>
+<img src="https://img.shields.io/badge/Node.js-161A24?style=flat-square&logo=nodedotjs&logoColor=339933" />
+<img src="https://img.shields.io/badge/Python-161A24?style=flat-square&logo=python&logoColor=3776AB" />
+<img src="https://img.shields.io/badge/SQL-161A24?style=flat-square&logo=postgresql&logoColor=4169E1" />
+<img src="https://img.shields.io/badge/Supabase-161A24?style=flat-square&logo=supabase&logoColor=3FCF8E" />
 
-### 📈 Estatísticas do GitHub
+**AI**
+<br/>
+<img src="https://img.shields.io/badge/LangGraph-161A24?style=flat-square&logo=langchain&logoColor=white" />
+<img src="https://img.shields.io/badge/RAG_·_GraphRAG-161A24?style=flat-square" />
+<img src="https://img.shields.io/badge/OpenAI-161A24?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Anthropic-161A24?style=flat-square&logo=anthropic&logoColor=D97757" />
+<img src="https://img.shields.io/badge/Gemini-161A24?style=flat-square&logo=googlegemini&logoColor=8E75B2" />
 
-<div style="display: flex; gap: 10px; flex-wrap: wrap;">
-  <img src="https://github-readme-stats.vercel.app/api?username=Filipee01&theme=vue-dark&show_icons=true&hide_border=true&count_private=false" alt="Stats" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Filipee01&theme=vue-dark&hide_border=true" alt="Streak" />
-</div>
+## Featured work
 
----
+| Project | What it does | Stack |
+| --- | --- | --- |
+| [**RealEstate Expert**](https://github.com/JoaoVitorSampaio/RealEstate-Expert) | AI expert system for real estate Q&A. I built the GraphRAG pipeline (intent detection, Cypher generation and a 5-check query validator) and a multi-provider LLM layer. | Python · LangGraph · Memgraph · ChromaDB |
+| **Service order & finance system** | Digital service orders sent to customers via WhatsApp, with expense tracking and automatic profit calculation. | Next.js · Node.js · TypeScript · Supabase |
+| **Sales & catalog system** | Sales, finances and a product catalog with an admin panel, covered by E2E tests. | Next.js · Node.js · Supabase · Playwright |
 
-### ✉️ Conecte-se Comigo
+## Experience
 
-<a href="https://www.instagram.com/filipee.01/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-<a href="https://api.whatsapp.com/send?phone=5581989774161&text=Ol%C3%A1%20filipe%2C%20tudo%20bem%3F" target="_blank"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" target="_blank"></a> 
-<a href = "mailto:luizlipinho-2011@hotmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/filipee01/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-
-
+| Role | Where | When |
+| --- | --- | --- |
+| Quality Engineer Associate | Accenture | 2025 – present |
+| Front-end Developer (Volunteer) | UFPB · LUMO Lab | 2026 – present |
+| Front-end Developer (Freelance) | STC Solutions | 2024 |
