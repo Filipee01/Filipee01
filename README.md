@@ -6,7 +6,6 @@
   <a href="https://www.linkedin.com/in/filipee01/"><img src="https://img.shields.io/badge/LinkedIn-filipee01-161A24?style=flat-square&logo=linkedin&logoColor=38BDF8" /></a>
   <a href="mailto:luizlipinho-2011@hotmail.com"><img src="https://img.shields.io/badge/Email-luizlipinho--2011%40hotmail.com-161A24?style=flat-square&logo=maildotru&logoColor=38BDF8" /></a>
   <img src="https://img.shields.io/badge/Based_in-Jo%C3%A3o_Pessoa%2C_Brazil-161A24?style=flat-square" />
-  <img src="https://img.shields.io/badge/Open_to-remote_work-161A24?style=flat-square" />
 </p>
 
 ## About
